@@ -18,7 +18,7 @@
 
   <section>
     <h2>Das Wichtigste in Kürze</h2>
-    <p>Bauchgefühl überträgt <strong>keine personenbezogenen Daten</strong> an mich oder Dritte. Alle Einträge werden <strong>nur auf deinem Gerät</strong> gespeichert. Es gibt kein Benutzerkonto, keine Werbung, keine Analyse- oder Tracking-Werkzeuge, keine iCloud-Synchronisierung und keine eigenen Server. Daten verlassen dein Gerät nur, wenn du sie <strong>ausdrücklich selbst teilst</strong> oder die Verbindung zu Apple Health einschaltest.</p>
+    <p>Bauchgefühl überträgt <strong>keine personenbezogenen Daten</strong> an mich oder Dritte. Alle Einträge werden <strong>auf deinem Gerät</strong> gespeichert. Es gibt kein Benutzerkonto, keine Werbung, keine Analyse- oder Tracking-Werkzeuge und keine eigenen Server. Daten verlassen dein Gerät nur, wenn du sie <strong>ausdrücklich selbst teilst</strong>, die Verbindung zu Apple Health einschaltest oder den iCloud-Sync in deine eigene private iCloud einschaltest.</p>
   </section>
 
   <section>
@@ -37,7 +37,17 @@
 
   <section>
     <h2>Widget und Apple Watch</h2>
-    <p>Für Widgets speichert die App eine kurze Zusammenfassung (z. B. Tage bis zur nächsten Blutung, Pillen-Stand) in einem geschützten Bereich auf deinem Gerät. Die Apple-Watch-App (Pro) erhält diese Zusammenfassung direkt von deinem iPhone über die Verbindung zwischen iPhone und Uhr; Einträge auf der Uhr werden an dein iPhone zurückgegeben. Ein Server ist nicht beteiligt.</p>
+    <p>Für Widgets speichert die App eine kurze Zusammenfassung (z. B. Tage bis zur nächsten Blutung, Pillen-Stand) in einem geschützten Bereich auf deinem Gerät. Die Apple-Watch-App erhält diese Zusammenfassung direkt von deinem iPhone über die Verbindung zwischen iPhone und Uhr; Einträge auf der Uhr werden an dein iPhone zurückgegeben. Ein Server ist nicht beteiligt.</p>
+  </section>
+
+  <section>
+    <h2>iCloud-Sync (optional, ab Version 1.1)</h2>
+    <p>Schaltest du unter <em>Mehr › iCloud</em> den iCloud-Sync ein, speichert die App deine Einträge zusätzlich in der <strong>privaten CloudKit-Datenbank deines eigenen Apple-Kontos</strong>, damit sie auf deinen anderen Geräten (z. B. iPad) erscheinen. Diese Datenbank gehört zu deinem Apple-Konto; ich als Entwickler habe keinen Zugriff darauf und sehe die Inhalte nicht. Die Speicherung und Übertragung übernimmt Apple (Apple Distribution International Ltd., Irland) gemäß der iCloud-Bedingungen und der Datenschutzrichtlinie von Apple. Schaltest du den Sync aus, bleiben die Einträge auf dem Gerät; die Kopie in iCloud kannst du in den iOS-Einstellungen unter <em>Apple-Konto › iCloud › Speicher verwalten</em> löschen. Ohne Einschalten wird nichts in iCloud gespeichert. <strong>Daten aus Apple Health werden nie in iCloud gespeichert:</strong> Bei eingeschaltetem Sync liest die App Blutungstage aus Health nur zur Anzeige und speichert sie nicht; synchronisiert wird nur, was du selbst in Bauchgefühl einträgst.</p>
+  </section>
+
+  <section>
+    <h2>Sicherung als Datei (ab Version 1.1)</h2>
+    <p>Unter <em>Mehr › Sicherung erstellen</em> erzeugt die App eine Datei mit all deinen Einträgen auf deinem Gerät. Wohin du sie über das Teilen-Menü speicherst oder weitergibst, entscheidest allein du. Die Datei ist nicht verschlüsselt – bewahre sie so sorgfältig auf wie deine Einträge. Beim Einlesen einer Sicherung werden die Daten nur auf deinem Gerät verarbeitet.</p>
   </section>
 
   <section>
@@ -62,7 +72,7 @@
 
   <section>
     <h2>Löschen</h2>
-    <p>Einzelne Einträge kannst du jederzeit ändern oder löschen, alle Daten unter <em>Mehr › Alle Einträge löschen</em>. Wenn du die App löschst, werden alle Daten auf dem Gerät entfernt. Was du in Apple Health geschrieben hast, verwaltest du in der Health-App.</p>
+    <p>Einzelne Einträge kannst du jederzeit ändern oder löschen, alle Daten unter <em>Mehr › Alle Einträge löschen</em>. Wenn du die App löschst, werden alle Daten auf dem Gerät entfernt. Mit eingeschaltetem iCloud-Sync wirkt „Alle Einträge löschen“ auch auf deinen anderen Geräten und in deiner iCloud. Was du in Apple Health geschrieben hast, verwaltest du in der Health-App.</p>
   </section>
 
   <section>
@@ -87,7 +97,7 @@
 
   <section id="en" lang="en">
     <h2>Privacy in brief (English)</h2>
-    <p>Bauchgefühl does <strong>not transmit any personal data</strong> to the developer or third parties. All entries (bleeding, flow, symptoms, mood, notes, contraception schedule and pill intake) are stored <strong>only on your device</strong>. There is no account, no advertising, no analytics or tracking, no iCloud sync and no server. Apple Health is used only if you turn it on; the Apple Watch app receives a short summary directly from your iPhone. Reports and CSV files are created on your device and shared only by you. Purchases are handled by Apple. Contact: Robert Richter, Am Landgraben 40, 53489 Sinzig, Germany, <a href="mailto:signorependejo@gmail.com">signorependejo@gmail.com</a>. The German version above is authoritative.</p>
+    <p>Bauchgefühl does <strong>not transmit any personal data</strong> to the developer or third parties. All entries (bleeding, flow, symptoms, mood, notes, contraception schedule and pill intake) are stored <strong>on your device</strong>. There is no account, no advertising, no analytics or tracking and no server. From version 1.1, you can turn on iCloud sync, which stores entries in the private CloudKit database of your own Apple account; the developer has no access to it. Data read from Apple Health is never stored in iCloud. Backup files are created on your device and stored only where you choose. Apple Health is used only if you turn it on; the Apple Watch app receives a short summary directly from your iPhone. Reports and CSV files are created on your device and shared only by you. Purchases are handled by Apple. Contact: Robert Richter, Am Landgraben 40, 53489 Sinzig, Germany, <a href="mailto:signorependejo@gmail.com">signorependejo@gmail.com</a>. The German version above is authoritative.</p>
   </section>
 
   <nav class="footer">
